@@ -1,9 +1,13 @@
-# moitara-site
+# moitara.social
 
-Site institucional da Moitará (moitara.social) — estático, nginx, publicado na VPS compartilhada da NAIIAN.
+Site da Moitará (estático, estilo "Cultivo Coletivo"). Editado pela **Gaia** (agente da Moitará) e pela NAIIAN.
 
-- Editar: `src/pages/*.html` (+ `src/partials/`), CSS em `css/site.css`, JS em `js/site.js`.
-- Gerar: `npm run build` (páginas versionadas; o Dockerfile só copia). Página nova = arquivo em `src/pages/` + `COPY` no Dockerfile.
-- Deploy (repo privado, imagem montada na própria VPS): `bash scripts/deploy.sh` → rsync pra `/docker/moitara-site/src` e `docker compose up -d --build`.
-- Formulário de contato → NAIIAN ONE, tenant `moitara`, fonte `moitara-site-contato` (`https://painel.moitara.social/api/forms/moitara-site-contato/submit`).
-- Fontes de conteúdo: pasta do Drive da Moitará (escopo, manifesto, portfólio, brandbook, `SITE/respostas_site.pdf`).
+## Como funciona
+- **Fonte**: `src/pages/**.html` (uma página por arquivo) + `src/partials/` (head, header, footer, doodles) + `css/site.css` + `js/site.js` + `assets/`.
+- `node scripts/build.mjs` gera as páginas finais (`index.html`, `catalogo/index.html`…) e o `sitemap.xml`. Página nova = arquivo novo em `src/pages/` (ex.: `src/pages/blog/novo-artigo.html` → `/blog/novo-artigo/`), começando pelo comentário `<!--meta title: … | description: … | nav: … | image: … -->`, com `<!-- @header -->` e `<!-- @footer -->`.
+- **Publicar**: commit na `main` do GitHub. O robô da VPS confere a `main` a cada minuto, compila num ambiente isolado e publica (status em `workspace/.publicacao/site.json` da Gaia). Ele recusa se a compilação falhar, se sumir o `index.html`, se sumir mais da metade das páginas ou se o selo do rodapé for removido.
+- Conferir no ar: `curl -s -H "Accept: text/html" https://moitara.social/<página>/`.
+
+## Regras
+- O rodapé termina com `Site gerenciado por NAIIAN ONE` (link https://naiian.one). Obrigatório.
+- Formulário de contato: `data-endpoint` aponta para o painel (`painel.moitara.social/api/forms/moitara-site-contato/submit`). Não trocar.

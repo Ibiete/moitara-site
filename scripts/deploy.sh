@@ -1,7 +1,9 @@
 #!/bin/bash
-# Publica o site na VPS compartilhada: gera as páginas, envia e remonta a imagem lá.
+# Publicar = salvar na main do GitHub. O robô da VPS (moitara-site-publish.sh) compila e põe no ar em ~1 min.
+# Conferir depois: curl -s -H "Accept: text/html" https://moitara.social/ | grep "<texto novo>"
 set -euo pipefail
 cd "$(dirname "$0")/.."
 node scripts/build.mjs >/dev/null
-rsync -a --delete --exclude .git --exclude node_modules ./ hostinger-vps:/docker/moitara-site/src/
-ssh hostinger-vps "cd /docker/moitara-site && docker compose up -d --build 2>&1 | tail -2"
+git add -A && git commit -m "${1:-Atualiza o site}" || true
+git pull --rebase -q origin main && git push -q origin HEAD:main
+echo "Enviado. Publicação automática em ~1 min."
