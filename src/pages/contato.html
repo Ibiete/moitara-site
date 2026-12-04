@@ -1,0 +1,51 @@
+<!--meta title: Contato | nav: contato | description: Fale com a Moitará pelo WhatsApp (27) 99715-7488, pelo Instagram @moita.ra e @moita.lab ou pelo formulário de contato. -->
+<!-- @header -->
+<main id="conteudo">
+
+<section class="cabeca">
+  <img class="cabeca__flor" src="/assets/img/simbolo.png" width="512" height="512" alt="">
+  <div class="wrap">
+    <p class="rotulo">Contato</p>
+    <h1>Vamos imaginar o próximo projeto juntos?</h1>
+    <p class="lead">Projetos, parcerias, experiências ou um jardim para transformar: conte pra gente. A primeira conversa é de acolhimento, para entendermos o seu contexto.</p>
+  </div>
+</section>
+
+<section class="secao" style="padding-top:0">
+  <div class="wrap contato-grid">
+    <div>
+      <h2 style="font-size:1.6rem">Canais</h2>
+      <ul class="canais">
+        <li><a href="https://wa.me/5527997157488?text=Ol%C3%A1%2C%20Moitar%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20conversar." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 20.5 5 16a8.5 8.5 0 1 1 3 3Z"/><path d="M9 9.5c.3 2.4 2.1 4.3 4.5 4.9l1-1.2 2 1-.5 1.6c-3.8.2-7.5-3.4-7.4-7.3L10.2 8l1 2Z"/></svg><span>WhatsApp comercial<small>(27) 99715-7488</small></span></a></li>
+        <li><a href="https://www.instagram.com/moita.ra/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.2 6.8h.01"/></svg><span>Instagram da Moitará<small>@moita.ra</small></span></a></li>
+        <li><a href="https://www.instagram.com/moita.lab/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.2 6.8h.01"/></svg><span>Instagram da Moita.Lab<small>@moita.lab: paisagismo e bioconstrução</small></span></a></li>
+      </ul>
+    </div>
+
+    <form class="form" data-form-contato data-endpoint="https://painel.moitara.social/api/forms/moitara-site-contato/submit" novalidate>
+      <div class="campo"><label for="f-nome">Nome <abbr class="req" title="obrigatório">*</abbr></label><input id="f-nome" name="name" type="text" autocomplete="name" required maxlength="160"></div>
+      <div class="campo"><label for="f-email">E-mail <abbr class="req" title="obrigatório">*</abbr></label><input id="f-email" name="email" type="email" autocomplete="email" required maxlength="200"></div>
+      <div class="campo"><label for="f-tel">WhatsApp</label><input id="f-tel" name="phone" type="tel" autocomplete="tel" maxlength="40" placeholder="(27) 9…"></div>
+      <div class="campo"><label for="f-perfil">Você fala por <abbr class="req" title="obrigatório">*</abbr></label>
+        <select id="f-perfil" name="perfil" required><option value="">Selecione</option><option>Empresa</option><option>Organização ou instituto</option><option>Município ou poder público</option><option>Escola</option><option>Comunidade ou coletivo</option><option>Pessoa física</option></select></div>
+      <div class="campo cheio"><label for="f-org">Organização</label><input id="f-org" name="organization" type="text" autocomplete="organization" maxlength="200" placeholder="Se houver"></div>
+      <fieldset class="campo cheio"><legend>Frentes de interesse</legend>
+        <div class="opcoes">
+          <label><input type="checkbox" name="frentes" value="Experiências">Experiências</label>
+          <label><input type="checkbox" name="frentes" value="Territórios Vivos">Territórios Vivos</label>
+          <label><input type="checkbox" name="frentes" value="Escola">Escola</label>
+          <label><input type="checkbox" name="frentes" value="Moita.Lab">Moita.Lab</label>
+          <label><input type="checkbox" name="frentes" value="Ainda não sei">Ainda não sei</label>
+        </div>
+      </fieldset>
+      <div class="campo cheio"><label for="f-msg">Mensagem <abbr class="req" title="obrigatório">*</abbr></label><textarea id="f-msg" name="message" required maxlength="5000" placeholder="Conte um pouco sobre o seu território, espaço ou ideia"></textarea></div>
+      <div class="pote" aria-hidden="true"><label for="f-site">Site</label><input id="f-site" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+      <label class="consentimento cheio"><input type="checkbox" name="consent" required><span>Autorizo o uso dos meus dados para que a Moitará entre em contato, conforme a <a href="/privacidade/">Política de Privacidade</a>. <abbr class="req" title="obrigatório">*</abbr></span></label>
+      <div class="cheio"><button class="btn btn--terra" type="submit">Enviar mensagem</button></div>
+      <p class="form__status cheio" role="status" aria-live="polite" data-ok="Mensagem enviada! A Moitará vai responder em breve." data-erro="Não foi possível enviar agora. Tente de novo em instantes ou fale pelo WhatsApp (27) 99715-7488."></p>
+    </form>
+  </div>
+</section>
+
+</main>
+<!-- @footer -->
