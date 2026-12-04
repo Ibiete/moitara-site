@@ -134,7 +134,7 @@ a:hover > .seta::after, .seta:hover::after { transform: translateX(3px); }
 .hero__foto .d1 { left: -18px; top: -20px; color: var(--amarelo); transform: rotate(-20deg); }
 .hero__foto .d2 { right: -14px; bottom: -6px; width: 110px; height: 110px; color: var(--roxo); transform: rotate(-12deg); }
 .hero__chips { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1.4rem; }
-.chip { white-space: nowrap; display: inline-flex; align-items: center; gap: .55rem; background: var(--rosa); color: var(--roxo); font: 400 1.15rem/1 var(--display); padding: .55em .9em .5em .6em; border-radius: 6px; transform: rotate(-1deg); text-decoration: none; }
+.chip { white-space: nowrap; display: inline-flex; align-items: center; gap: .55rem; background: var(--amarelo); color: var(--roxo); font: 400 1.15rem/1 var(--display); padding: .55em .9em .5em .6em; border-radius: 6px; transform: rotate(-1deg); text-decoration: none; }
 .chip:nth-child(2n) { transform: rotate(1.2deg); background: #fff; }
 .chip .doodle { width: 30px; height: 30px; color: var(--roxo); }
 .hero__terra { height: 70px; margin-top: clamp(1.5rem, 4vw, 2.5rem); background: url(/assets/img/terra.svg) 0 100% / 100% 100% no-repeat; position: relative; }
@@ -160,6 +160,7 @@ a:hover > .seta::after, .seta:hover::after { transform: translateX(3px); }
 .duo--inv > :first-child { order: 2; }
 .duo > .recorte { aspect-ratio: 4/5; }
 .duo > .recorte.paisagem { aspect-ratio: 4/3; }
+.duo > * { min-width: 0; max-width: 100%; }
 @media (max-width: 860px) { .duo { grid-template-columns: 1fr; } .duo--inv > :first-child { order: 0; } }
 .citacao { font: 400 clamp(1.45rem, 2.6vw, 2rem)/1.2 var(--display); color: var(--roxo); background: var(--amarelo); padding: 1.1em 1.2em; margin: 1.6em 0 0; transform: rotate(-1.2deg); position: relative; border-radius: 4px; }
 .citacao::before { content: "“"; position: absolute; top: -.45em; left: .2em; font-size: 3em; color: var(--rosa); line-height: 1; }
@@ -347,10 +348,17 @@ fieldset.campo { border: 0; padding: 0; margin: 0; }
 .rodape::before { content: ""; position: absolute; left: 0; right: 0; top: -58px; height: 60px; background: url(/assets/img/terra.svg) 0 100% / 100% 100% no-repeat; }
 .rodape__brotos { position: absolute; top: -104px; left: 0; right: 0; display: flex; justify-content: space-around; pointer-events: none; }
 .rodape__brotos .doodle { width: 50px; height: 50px; color: var(--verde); }
+/* espaço para a terra e as mudinhas do rodapé não cobrirem o fim da última seção */
+main > :last-child::after { content: ""; display: block; height: 72px; }
 .rodape__grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 2.5rem; }
-@media (max-width: 760px) { .rodape__grid { grid-template-columns: 1fr; } }
 .rodape__marca img { width: 128px; margin-bottom: 1.2rem; }
 .rodape__marca p { max-width: 26em; font-weight: 600; }
+@media (max-width: 760px) {
+  .rodape__grid { grid-template-columns: 1fr; }
+  .rodape__marca { text-align: center; }
+  .rodape__marca img { display: block; margin-inline: auto; }
+  .rodape__marca p { margin-inline: auto; }
+}
 .rodape h2 { font: 400 1.35rem/1 var(--display); color: var(--amarelo); margin-bottom: 1rem; }
 .rodape__col { display: flex; flex-direction: column; gap: .55rem; }
 .rodape a { color: #fff; text-decoration: none; font-weight: 700; }
