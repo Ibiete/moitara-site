@@ -8,7 +8,7 @@ import { join, relative, dirname } from "node:path";
 const root = new URL("..", import.meta.url).pathname;
 const pagesDir = join(root, "src/pages");
 const partial = (n) => readFileSync(join(root, "src/partials", `${n}.html`), "utf8");
-const header = partial("header");
+const header = partial("doodles") + "\n" + partial("header");
 const footer = partial("footer");
 const head = partial("head");
 const SITE = "https://moitara.social";
