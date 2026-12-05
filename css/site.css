@@ -459,3 +459,7 @@ main > :last-child::after { content: ""; display: block; height: 72px; }
 /* Crédito técnico secundário, legível e com link preservado. */
 .rodape .selo { font-size: .75rem; line-height: 1.5; font-weight: 400; }
 .rodape .selo a { font-weight: 400; text-underline-offset: .15em; }
+
+/* Mesma fileira de brotos da abertura também no rodapé. */
+.hero__brotos .doodle, .rodape__brotos .doodle { width: 54px; height: 54px; color: var(--verde); flex: 0 0 54px; }
+.hero__brotos, .rodape__brotos { justify-content: space-around; }
