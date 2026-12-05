@@ -455,3 +455,4 @@ main > :last-child::after { content: ""; display: block; height: 72px; }
 @media (prefers-reduced-motion: reduce) { .giro span { animation: none; } }
 /* Recorta apenas o excesso lateral das folhas decorativas em movimento. */
 .rodape__brotos { clip-path: inset(-20px 0 -20px); }
+.rodape__brotos { overflow: hidden; padding-top: 10px; margin-top: -10px; }
