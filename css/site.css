@@ -83,7 +83,7 @@ a:hover > .seta::after, .seta:hover::after { transform: translateX(3px); }
 .menu a:not(.btn):hover, .menu a[aria-current] { background-size: 100% 40%; }
 .menu-btn { display: none; background: none; border: 0; width: 46px; height: 46px; padding: 10px; cursor: pointer; }
 .menu-btn span { display: block; height: 3px; border-radius: 3px; background: var(--roxo); margin: 5px 0; transition: transform .3s, opacity .3s; }
-@media (max-width: 940px) {
+@media (max-width: 1100px) {
   .marca__txt small { display: none; }
   .menu-btn { display: block; }
   .menu { position: fixed; inset: 82px 0 auto 0; flex-direction: column; align-items: stretch; gap: 0; background: var(--amarelo); padding: .5rem 1.25rem 1.6rem; border-bottom: 3px solid var(--roxo); transform: translateY(-115%); visibility: hidden; transition: transform .35s, visibility .35s; max-height: calc(100vh - 82px); overflow: auto; }
@@ -429,3 +429,29 @@ main > :last-child::after { content: ""; display: block; height: 72px; }
   .hero__foto .d2 { right: 12px; bottom: 0; width: 86px; height: 86px; }
   .hero__chips { position: relative; z-index: 1; }
 }
+
+/* Segunda rodada aprovada para a prévia: cabeçalho opção 2 e refinamentos. */
+.marca__txt { font: 700 1.65rem/1.1 'Montserrat', var(--sans); letter-spacing: .055em; gap: .35rem; }
+.marca__txt small { display: block; font: 400 .59rem/1.4 'Montserrat', var(--sans); letter-spacing: .015em; text-transform: none; color: var(--roxo); }
+.btn--terra, .btn--sm, .secao--roxo .btn--terra { box-shadow: 0 3px 0 -1px var(--rosa); }
+.btn--terra:hover, .btn--sm:hover, .secao--roxo .btn--terra:hover { box-shadow: 0 4px 0 -1px var(--rosa); transform: translateY(-1px); }
+.btn--terra:active, .btn--sm:active { box-shadow: none; transform: translateY(2px); }
+.acolhimento h2, h2:has(.giro) { line-height: 1.28; }
+.giro { transform: none; margin-block: .2em .08em; padding: .05em .22em; line-height: 1.25; vertical-align: baseline; }
+.giro span { animation: giro-suave .3s ease both; }
+@keyframes giro-suave { from { opacity: 0; } to { opacity: 1; } }
+@media (max-width: 600px) {
+  .marca { gap: .5rem; min-width: 0; }
+  .marca img { width: 54px; }
+  .marca__txt { font-size: 1.4rem; letter-spacing: .045em; }
+  .marca__txt small { display: block; font-size: .54rem; max-width: 175px; }
+  .menu-btn { flex-shrink: 0; }
+}
+@media (max-width: 350px) {
+  .marca img { width: 44px; }
+  .marca__txt { font-size: 1.2rem; }
+  .marca__txt small { max-width: 145px; }
+}
+@media (prefers-reduced-motion: reduce) { .giro span { animation: none; } }
+/* Recorta apenas o excesso lateral das folhas decorativas em movimento. */
+.rodape__brotos { clip-path: inset(-20px 0 -20px); }
