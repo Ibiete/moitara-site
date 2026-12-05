@@ -468,3 +468,5 @@ main > :last-child::after { content: ""; display: block; height: 72px; }
 .cabeca__doodles { width: 62px; height: 76px; }
 .cabeca__doodles > svg:first-child { position: absolute; left: 0; bottom: 0; }
 .cabeca__doodles > svg:nth-child(2) { width: 54px; height: 54px; left: 7px; top: -2px; }
+/* Todos os territórios com o mesmo fundo amarelo. */
+.territorios li:nth-child(n) { background: var(--amarelo); }
