@@ -456,3 +456,6 @@ main > :last-child::after { content: ""; display: block; height: 72px; }
 /* Recorta apenas o excesso lateral das folhas decorativas em movimento. */
 .rodape__brotos { clip-path: inset(-20px 0 -20px); }
 .rodape__brotos { overflow: hidden; padding-top: 10px; margin-top: -10px; }
+/* Crédito técnico secundário, legível e com link preservado. */
+.rodape .selo { font-size: .75rem; line-height: 1.5; font-weight: 400; }
+.rodape .selo a { font-weight: 400; text-underline-offset: .15em; }
