@@ -463,3 +463,8 @@ main > :last-child::after { content: ""; display: block; height: 72px; }
 
 /* Etiqueta inicial abaixo do recorte superior do papel: sem rosa invadindo. */
 .hero__papel { padding-top: clamp(3.8rem, 6vw, 5rem); }
+
+/* Sem marca giratória ao fundo; raios formam uma coroa sobre o broto. */
+.cabeca__doodles { width: 62px; height: 76px; }
+.cabeca__doodles > svg:first-child { position: absolute; left: 0; bottom: 0; }
+.cabeca__doodles > svg:nth-child(2) { width: 54px; height: 54px; left: 7px; top: -2px; }
