@@ -433,9 +433,6 @@ main > :last-child::after { content: ""; display: block; height: 72px; }
 /* Segunda rodada aprovada para a prévia: cabeçalho opção 2 e refinamentos. */
 .marca__txt { font: 700 1.65rem/1.1 'Montserrat', var(--sans); letter-spacing: .055em; gap: .35rem; }
 .marca__txt small { display: block; font: 400 .59rem/1.4 'Montserrat', var(--sans); letter-spacing: .015em; text-transform: none; color: var(--roxo); }
-.btn--terra, .btn--sm, .secao--roxo .btn--terra { box-shadow: 0 3px 0 -1px var(--rosa); }
-.btn--terra:hover, .btn--sm:hover, .secao--roxo .btn--terra:hover { box-shadow: 0 4px 0 -1px var(--rosa); transform: translateY(-1px); }
-.btn--terra:active, .btn--sm:active { box-shadow: none; transform: translateY(2px); }
 .acolhimento h2, h2:has(.giro) { line-height: 1.28; }
 .giro { transform: none; margin-block: .2em .08em; padding: .05em .22em; line-height: 1.25; vertical-align: baseline; }
 .giro span { animation: giro-suave .3s ease both; }
@@ -463,6 +460,6 @@ main > :last-child::after { content: ""; display: block; height: 72px; }
 /* Mesma fileira de brotos da abertura também no rodapé. */
 .hero__brotos .doodle, .rodape__brotos .doodle { width: 54px; height: 54px; color: var(--verde); flex: 0 0 54px; }
 .hero__brotos, .rodape__brotos { justify-content: space-around; }
-/* Botão roxo sem sombra rosa, com mais respiro na abertura. */
-.btn--terra, .btn--terra:hover, .btn--terra:active, .btn--sm, .btn--sm:hover, .secao--roxo .btn--terra, .secao--roxo .btn--terra:hover { box-shadow: none; }
-.hero__papel .hero__acoes { margin-top: 2.2rem; gap: 1.15rem; }
+
+/* Etiqueta inicial abaixo do recorte superior do papel: sem rosa invadindo. */
+.hero__papel { padding-top: clamp(3.8rem, 6vw, 5rem); }
