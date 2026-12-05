@@ -463,3 +463,6 @@ main > :last-child::after { content: ""; display: block; height: 72px; }
 /* Mesma fileira de brotos da abertura também no rodapé. */
 .hero__brotos .doodle, .rodape__brotos .doodle { width: 54px; height: 54px; color: var(--verde); flex: 0 0 54px; }
 .hero__brotos, .rodape__brotos { justify-content: space-around; }
+/* Botão roxo sem sombra rosa, com mais respiro na abertura. */
+.btn--terra, .btn--terra:hover, .btn--terra:active, .btn--sm, .btn--sm:hover, .secao--roxo .btn--terra, .secao--roxo .btn--terra:hover { box-shadow: none; }
+.hero__papel .hero__acoes { margin-top: 2.2rem; gap: 1.15rem; }
