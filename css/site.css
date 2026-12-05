@@ -404,3 +404,28 @@ main > :last-child::after { content: ""; display: block; height: 72px; }
 .artigo--guia :is(a,input,summary):focus-visible { outline:3px solid #1F7A3B; outline-offset:4px; }
 .guia-convite { background:#FFE14D; }
 @media print { .guia-indice,.guia-convite { display:none; } .guia-check { break-inside:avoid; } }
+
+/* Revisão visual solicitada pelo Rian — prévia dezembro/2026 */
+/* Etiquetas contrastam com a seção e com os marca-textos. */
+.hero__papel p.rotulo { background: var(--roxo); color: var(--amarelo); font: 800 .8rem/1.35 var(--sans); letter-spacing: .1em; }
+.secao--rosa .rotulo, .secao--papel .rotulo { background: var(--roxo); color: var(--amarelo); }
+.cabeca__doodles { position: relative; display: block; width: 68px; height: 54px; }
+.cabeca__doodles > svg:first-child { width: 54px; height: 54px; }
+.cabeca__doodles > svg:nth-child(2) { position: absolute; width: 34px; height: 34px; left: 36px; top: -3px; }
+/* O caule termina dentro da borda de terra, inclusive durante a animação. */
+.rodape__brotos { top: -92px; }
+.hero__brotos { bottom: 43px; }
+.acolhimento__doodles { align-items: center; }
+/* Parceiros em faixa manual: sem cartões brancos nem movimento automático. */
+.parceiros { display: flex; gap: 1.5rem; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; padding: 1.2rem .25rem; scrollbar-color: var(--roxo) var(--rosa-claro); scrollbar-width: auto; }
+.parceiros li { flex: 0 0 138px; height: 96px; padding: .5rem; background: transparent; border: 0; border-radius: 0; scroll-snap-align: start; }
+.parceiros li:nth-child(n) { transform: none; }
+.parceiros img { max-width: 122px; max-height: 64px; mix-blend-mode: multiply; }
+.parceiros .nome { font-size: 1rem; }
+.parceiros:focus-visible { outline: 3px solid var(--roxo); outline-offset: 5px; }
+.parceiros__ajuda { font-size: .9rem; margin: .8rem 0 0; color: var(--roxo); }
+@media (max-width: 880px) {
+  .hero__foto { padding-bottom: 94px; }
+  .hero__foto .d2 { right: 12px; bottom: 0; width: 86px; height: 86px; }
+  .hero__chips { position: relative; z-index: 1; }
+}
