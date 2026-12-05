@@ -425,7 +425,7 @@ main > :last-child::after { content: ""; display: block; height: 72px; }
 .parceiros:focus-visible { outline: 3px solid var(--roxo); outline-offset: 5px; }
 .parceiros__ajuda { font-size: .9rem; margin: .8rem 0 0; color: var(--roxo); }
 @media (max-width: 880px) {
-  .hero__foto { padding-bottom: 94px; }
+  .hero__foto { padding-bottom: 120px; }
   .hero__foto .d2 { right: 12px; bottom: 0; width: 86px; height: 86px; }
   .hero__chips { position: relative; z-index: 1; }
 }
