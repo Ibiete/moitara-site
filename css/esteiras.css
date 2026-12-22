@@ -1,0 +1,22 @@
+/* Continuous logo ribbons, with pause control and reduced-motion fallback. */
+.esteira { margin-top:1.6rem; }
+.esteira__controles { display:flex; align-items:center; justify-content:space-between; gap:1rem; margin-bottom:1rem; flex-wrap:wrap; }
+.esteira__controles p,.esteira__nota { font-size:.94rem; color:var(--roxo); margin:0; }
+.esteira__pausa { cursor:pointer; padding:.55rem 1rem; font:inherit; font-weight:800; border:2px solid var(--roxo); border-radius:2rem; background:var(--papel,#F7F0E3); color:var(--roxo); }
+.esteira__pausa[hidden] { display:none; }
+.esteira__janela { overflow-x:auto; padding:.75rem 0; border-top:2px solid var(--roxo); border-bottom:2px solid var(--roxo); }
+.esteira__trilho { display:flex; width:max-content; }
+.esteira__grupo { list-style:none; padding:0 24px 0 0; margin:0; display:flex; gap:24px; width:max-content; min-width:min(1200px,100vw); justify-content:space-around; flex-shrink:0; }
+.esteira__item { flex:0 0 210px; width:210px; height:150px; padding:1rem; display:flex; flex-direction:column; gap:.3rem; align-items:center; justify-content:center; background:#fff; border-radius:8px; }
+.esteira__item img { display:block; max-width:100%; width:auto; height:auto; max-height:102px; object-fit:contain; }
+.esteira__legenda { font-size:.78rem; line-height:1.25; text-align:center; color:var(--roxo); }
+.esteira__item:has(.esteira__legenda) img { max-height:60px; }
+.esteira__nota { margin-top:1rem; }
+.esteira--ativa .esteira__janela { overflow:hidden; }
+.esteira--ativa .esteira__trilho { animation:esteira-correr var(--esteira-tempo,65s) linear infinite; }
+.esteira--pausada .esteira__trilho,.esteira:hover .esteira__trilho,.esteira:focus-within .esteira__trilho { animation-play-state:paused; }
+.esteira__janela:focus-visible,.esteira__pausa:focus-visible { outline:3px solid var(--verde,#1F7A3B); outline-offset:4px; }
+@keyframes esteira-correr { to { transform:translateX(-50%); } }
+@media (max-width:620px) { .esteira__item { flex-basis:165px; width:165px; height:132px; } .esteira__grupo { gap:16px; padding-right:16px; } .esteira__item img { max-height:90px; } }
+@media (prefers-reduced-motion:reduce) { .esteira--ativa .esteira__trilho { animation:none; } .esteira--ativa .esteira__janela { overflow-x:auto; } .esteira__grupo[aria-hidden="true"],.esteira__pausa { display:none; } }
+@media print { .esteira__trilho { animation:none!important; transform:none!important; width:auto; } .esteira__grupo { flex-wrap:wrap; min-width:0; } .esteira__grupo[aria-hidden="true"],.esteira__pausa { display:none; } }
