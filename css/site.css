@@ -503,4 +503,4 @@ body.jornal-aberto { overflow: hidden; }
 @media (max-width:640px) { .acolhimento--solucoes h2 { font-size:clamp(1.5rem,6.8vw,1.9rem); } }
 
 /* Mobile header: menu, brand name and subtitle, then the symbol. */
-@media (max-width:1100px) { .topo .marca { flex-direction:row-reverse; } }
+@media (max-width:1100px) { .topo .marca { flex-direction:row-reverse; flex:1; justify-content:space-between; min-width:0; } }
