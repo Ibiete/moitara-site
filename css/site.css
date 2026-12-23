@@ -504,3 +504,6 @@ body.jornal-aberto { overflow: hidden; }
 
 /* Mobile header: menu, brand name and subtitle, then the symbol. */
 @media (max-width:1100px) { .topo .marca { flex-direction:row-reverse; flex:1; justify-content:space-between; min-width:0; } }
+
+/* A stable final line for every rotating audience on mobile. */
+@media (max-width:640px) { .acolhimento--solucoes .pergunta-final { display:block; font-size:clamp(1.1rem,5.2vw,1.45rem); } }
