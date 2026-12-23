@@ -472,4 +472,4 @@ main > :last-child::after { content: ""; display: block; height: 72px; }
 .territorios li:nth-child(n) { background: var(--amarelo); }
 
 /* Keep the section label visible below the fixed navigation on anchor arrival. */
-#quem-somos { scroll-margin-top:110px; }
+#quem-somos, #parceiros { scroll-margin-top:110px; }
