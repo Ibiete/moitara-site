@@ -473,3 +473,27 @@ main > :last-child::after { content: ""; display: block; height: 72px; }
 
 /* Keep the section label visible below the fixed navigation on anchor arrival. */
 #quem-somos, #parceiros { scroll-margin-top:110px; }
+
+/* Convite de novidades: leve, acessível e sem interromper a leitura a cada página. */
+body.jornal-aberto { overflow: hidden; }
+.jornal { width: min(520px, calc(100vw - 32px)); max-height: calc(100dvh - 32px); padding: 2rem; border: 2px solid var(--roxo); border-radius: 16px; background: var(--papel) url(/assets/img/grao.svg); color: var(--roxo); box-shadow: 7px 7px 0 var(--rosa); overflow-y: auto; }
+.jornal::backdrop { background: rgba(36, 16, 51, .55); }
+.jornal__fechar { position: absolute; top: .55rem; right: .6rem; width: 44px; height: 44px; border: 0; border-radius: 50%; background: transparent; color: var(--roxo); font: 400 2rem/1 var(--sans); cursor: pointer; }
+.jornal__selo { display: block; margin-bottom: .5rem; }
+.jornal__selo .doodle { width: 46px; height: 46px; }
+.jornal h2 { font-size: clamp(2rem, 6vw, 2.7rem); max-width: 13em; }
+.jornal p { line-height: 1.5; }
+.jornal__label { display: block; font-weight: 800; margin: 1.2rem 0 .4rem; }
+.jornal input[type=email] { width: 100%; padding: .8rem; border: 2px solid var(--roxo); border-radius: 7px; color: var(--roxo); background: #fff; font: 400 1rem/1.4 var(--sans); }
+.jornal__consentimento { display: flex; align-items: flex-start; gap: .6rem; margin: 1rem 0; font-size: .88rem; line-height: 1.5; }
+.jornal__consentimento input { flex: 0 0 20px; width: 20px; height: 20px; margin: .15rem 0 0; accent-color: var(--roxo); }
+.jornal .btn { justify-content: center; width: 100%; line-height: 1.3; }
+.jornal .btn:disabled { opacity: .7; cursor: wait; }
+.jornal__nota { font-size: .78rem; margin: 1rem 0 0; }
+.jornal__status { font-size: .95rem; font-weight: 800; margin: .8rem 0 0; }
+.jornal__status:empty { display: none; }
+.jornal__previa { padding: .6rem; background: var(--amarelo); font-size: .8rem; }
+.jornal__link { padding: 0; border: 0; background: none; color: #fff; text-align: left; font: 700 .97rem/1.5 var(--sans); cursor: pointer; }
+.jornal__link:hover { text-decoration: underline; }
+.jornal :focus-visible, .jornal__link:focus-visible { outline: 3px solid var(--verde); outline-offset: 3px; }
+@media (max-width: 480px) { .jornal { padding: 1.4rem; } .jornal__selo { margin-bottom: 0; } }
