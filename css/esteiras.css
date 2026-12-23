@@ -12,7 +12,6 @@
 .esteira__nota { margin-top:1rem; }
 .esteira--ativa .esteira__janela { overflow:hidden; }
 .esteira--ativa .esteira__trilho { animation:esteira-correr var(--esteira-tempo,65s) linear infinite; }
-.esteira--pausada .esteira__trilho,.esteira:hover .esteira__trilho,.esteira:focus-within .esteira__trilho { animation-play-state:paused; }
 .esteira__janela:focus-visible,.esteira__pausa:focus-visible { outline:3px solid var(--verde,#1F7A3B); outline-offset:4px; }
 @keyframes esteira-correr { to { transform:translateX(-50%); } }
 @media (max-width:620px) { .esteira__item { flex-basis:165px; width:165px; height:132px; } .esteira__grupo { gap:16px; padding-right:16px; } .esteira__item img { max-height:90px; } }
