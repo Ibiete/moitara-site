@@ -497,3 +497,7 @@ body.jornal-aberto { overflow: hidden; }
 .jornal__link:hover { text-decoration: underline; }
 .jornal :focus-visible, .jornal__link:focus-visible { outline: 3px solid var(--verde); outline-offset: 3px; }
 @media (max-width: 480px) { .jornal { padding: 1.4rem; } .jornal__selo { margin-bottom: 0; } }
+
+/* Keep the question mark with the rotating phrase in the solutions invitation. */
+.pergunta-final { display:inline-block; white-space:nowrap; }
+@media (max-width:640px) { .acolhimento--solucoes h2 { font-size:clamp(1.5rem,6.8vw,1.9rem); } }
