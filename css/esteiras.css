@@ -24,3 +24,10 @@
 .esteira__marca img { position:absolute; width:var(--marca-w); height:var(--marca-h); left:var(--marca-x); top:var(--marca-y); max-width:none!important; max-height:none!important; mix-blend-mode:multiply; }
 .esteira__item:has(.esteira__legenda) .esteira__marca img { max-height:none; }
 @media (max-width:620px) { .esteira__item { flex-basis:146px; width:146px; height:112px; padding:.5rem; } }
+
+/* Equal lateral breathing room between the visible marks, including the loop seam. */
+.esteira__grupo { gap:64px; padding-right:64px; min-width:0; justify-content:flex-start; }
+.esteira__item { position:relative; flex:0 0 auto; width:auto; padding:0; }
+.esteira__marca { width:var(--marca-caixa,122px); }
+.esteira__legenda { position:absolute; top:calc(50% + 36px); left:50%; transform:translateX(-50%); width:174px; }
+@media (max-width:620px) { .esteira__grupo { gap:40px; padding-right:40px; } .esteira__item { flex-basis:auto; width:auto; padding:0; } }
