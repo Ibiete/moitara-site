@@ -2,9 +2,7 @@
 .esteira { margin-top:1.6rem; }
 .esteira__controles { display:flex; align-items:center; justify-content:space-between; gap:1rem; margin-bottom:1rem; flex-wrap:wrap; }
 .esteira__controles p,.esteira__nota { font-size:.94rem; color:var(--roxo); margin:0; }
-.esteira__pausa { cursor:pointer; padding:.55rem 1rem; font:inherit; font-weight:800; border:2px solid var(--roxo); border-radius:2rem; background:var(--papel,#F7F0E3); color:var(--roxo); }
-.esteira__pausa[hidden] { display:none; }
-.esteira__janela { background:transparent; overflow-x:auto; padding:.75rem 0; border-top:2px solid var(--roxo); border-bottom:2px solid var(--roxo); }
+.esteira__janela { background:transparent; overflow-x:auto; padding:.75rem 0; border:0; }
 .esteira__trilho { display:flex; width:max-content; mix-blend-mode:multiply; }
 .esteira__grupo { list-style:none; padding:0 24px 0 0; margin:0; display:flex; gap:24px; width:max-content; min-width:min(1200px,100vw); justify-content:space-around; flex-shrink:0; }
 .esteira__item { flex:0 0 174px; width:174px; height:120px; padding:1rem; display:flex; flex-direction:column; gap:.3rem; align-items:center; justify-content:center; background:transparent; border-radius:0; }
